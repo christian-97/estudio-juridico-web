@@ -1437,3 +1437,8 @@ button {
 .fade-up-delay-3 { transition-delay: 0.3s; }
 .fade-up-delay-4 { transition-delay: 0.4s; }
 .fade-up-delay-5 { transition-delay: 0.5s; }
+
+/* ── SVG Icon Colors ──────────────────────────────────────── */
+.servicio-icon { color: var(--color-accent); }
+.servicio-icon svg { display: block; }
+.footer-contact-item .icon { display: inline-flex; align-items: center; }
